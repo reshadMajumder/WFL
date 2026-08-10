@@ -74,25 +74,25 @@ const milestones = [
 
 const leadership = [
   {
-    name: "Shadman Shahriyar Nafi",
-    role: "Director",
-    description: "Leading strategic initiatives and business development",
-    mobile: "+880 1765 407019",
-    email: "nafi@worldfamouslogistics.com",
-  },
-  {
     name: "MD. Abul Hossain",
-    role: "Chairman",
+    role: "Managing Partner",
     description: "Visionary leadership and corporate governance",
     mobile: "+880 1711 825233",
     email: "a.hossain@worldfamouslogistics.com",
   },
   {
-    name: "Md. Nazmul Haque",
-    role: "Managing Director",
-    description: "Operational excellence and strategic management",
-    mobile: "+880 1713 063486",
-    email: "nazmul.haque@worldfamouslogistics.com",
+    name: "Shadman Shahriyar Nafi",
+    role: "Partner",
+    description: "Leading strategic initiatives and business development",
+    mobile: "+880 1765 407019",
+    email: "nafi@worldfamouslogistics.com",
+  },
+  {
+    name: "Md. Salahudiin Chowdhury",
+    role: "Senior Manager – Import Operations",
+    description: "Overseeing import operations and supply chain logistics",
+    mobile: "+8801312531150",
+    email: "salahuddin.bd@worldfamouslogistics.com",
   },
 ]
 

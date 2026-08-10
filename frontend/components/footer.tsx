@@ -116,9 +116,9 @@ export function Footer() {
                 <h3 className="font-semibold text-primary-foreground">Email</h3>
               </div>
               <div className="space-y-2 text-sm text-primary-foreground/70">
-                <div>nafi@worldfamouslogistics.com</div>
                 <div>a.hossain@worldfamouslogistics.com</div>
-                <div>nazmul.haque@worldfamouslogistics.com</div>
+                <div>nafi@worldfamouslogistics.com</div>
+                <div>salahuddin.bd@worldfamouslogistics.com</div>
               </div>
             </div>
             <div>
@@ -128,9 +128,9 @@ export function Footer() {
               </div>
               <div className="space-y-2 text-sm text-primary-foreground/70">
                 <div>Office: +880-02334419246</div>
-                <div>Director: +880 1765 407019</div>
-                <div>Chairman: +880 1711 825233</div>
-                <div>Managing Director: +880 1713 063486</div>
+                <div>Managing Partner: +880 1711 825233</div>
+                <div>Partner: +880 1765 407019</div>
+                <div>Senior Manager: +8801312531150</div>
               </div>
             </div>
             <div>

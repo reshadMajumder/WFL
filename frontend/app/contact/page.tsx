@@ -258,9 +258,9 @@ export default function ContactPage() {
                       <div className="min-w-0 break-words">
                         <h3 className="font-semibold text-sm md:text-base">Email</h3>
                         <div className="mt-1 text-xs md:text-sm text-muted-foreground space-y-1">
-                          <p className="break-all">nafi@worldfamouslogistics.com</p>
                           <p className="break-all">a.hossain@worldfamouslogistics.com</p>
-                          <p className="break-all">nazmul.haque@worldfamouslogistics.com</p>
+                          <p className="break-all">nafi@worldfamouslogistics.com</p>
+                          <p className="break-all">salahuddin.bd@worldfamouslogistics.com</p>
                         </div>
                       </div>
                     </div>
@@ -285,19 +285,19 @@ export default function ContactPage() {
                     <h3 className="font-semibold text-sm md:text-base mb-4">Key Contacts</h3>
                     <div className="space-y-4 text-xs md:text-sm">
                       <div className="pb-3 border-b border-border last:border-0 last:pb-0">
-                        <p className="font-semibold">Shadman Shahriyar Nafi</p>
-                        <p className="text-accent mt-0.5">Director</p>
-                        <p className="text-muted-foreground mt-1">+880 1765 407019</p>
-                      </div>
-                      <div className="pb-3 border-b border-border last:border-0 last:pb-0">
                         <p className="font-semibold">MD. Abul Hossain</p>
-                        <p className="text-accent mt-0.5">Chairman</p>
+                        <p className="text-accent mt-0.5">Managing Partner</p>
                         <p className="text-muted-foreground mt-1">+880 1711 825233</p>
                       </div>
                       <div className="pb-3 border-b border-border last:border-0 last:pb-0">
-                        <p className="font-semibold">Md. Nazmul Haque</p>
-                        <p className="text-accent mt-0.5">Managing Director</p>
-                        <p className="text-muted-foreground mt-1">+880 1713 063486</p>
+                        <p className="font-semibold">Shadman Shahriyar Nafi</p>
+                        <p className="text-accent mt-0.5">Partner</p>
+                        <p className="text-muted-foreground mt-1">+880 1765 407019</p>
+                      </div>
+                      <div className="pb-3 border-b border-border last:border-0 last:pb-0">
+                        <p className="font-semibold">Md. Salahudiin Chowdhury</p>
+                        <p className="text-accent mt-0.5">Senior Manager – Import Operations</p>
+                        <p className="text-muted-foreground mt-1">+8801312531150</p>
                       </div>
                     </div>
                   </div>
