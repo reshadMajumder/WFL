@@ -4,6 +4,14 @@ import { Footer } from "@/components/footer"
 import { PageHeader } from "@/components/page-header"
 import { Button } from "@/components/ui/button"
 import { HelpCircle, Phone, MessageSquare, Package, Ship, Truck, FileCheck } from "lucide-react"
+import { JsonLd } from "@/components/json-ld"
+import { createPageMetadata, SITE_URL } from "@/lib/seo"
+
+export const metadata = createPageMetadata(
+  "Freight Shipping FAQs and Support",
+  "Find answers about freight bookings, shipment tracking, customs documents, payments and clearance from the World Famous Logistics BD support team.",
+  "/support/",
+)
 
 const faqs = [
   {
@@ -33,6 +41,20 @@ const faqs = [
   },
 ]
 
+const faqStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: faq.answer,
+    },
+  })),
+  mainEntityOfPage: `${SITE_URL}/support/`,
+}
+
 const supportCategories = [
   { icon: Package, title: "Booking Support", description: "Help with placing new bookings", href: "/contact" },
   { icon: Ship, title: "Shipment Queries", description: "Questions about existing shipments", href: "/tracking" },
@@ -43,6 +65,7 @@ const supportCategories = [
 export default function SupportPage() {
   return (
     <div className="min-h-screen flex flex-col">
+      <JsonLd data={faqStructuredData} />
       <Header />
       <main className="flex-1">
         <PageHeader

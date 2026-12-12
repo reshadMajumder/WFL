@@ -3,6 +3,13 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { PageHeader } from "@/components/page-header"
 import { Ship, Plane, Truck, FileCheck, ArrowRight } from "lucide-react"
+import { createPageMetadata } from "@/lib/seo"
+
+export const metadata = createPageMetadata(
+  "Freight and Logistics Services",
+  "Explore air freight, sea freight, road transport and customs clearance from World Famous Logistics BD, a Bangladesh-based freight forwarder.",
+  "/services/",
+)
 
 const services = [
   {

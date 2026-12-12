@@ -5,6 +5,13 @@ import { PageHeader } from "@/components/page-header"
 import { Button } from "@/components/ui/button"
 import { BookConsignmentDialog } from "@/components/book-consignment-dialog"
 import { Package, Search, FileText, Truck, CheckCircle, ArrowRight } from "lucide-react"
+import { createPageMetadata } from "@/lib/seo"
+
+export const metadata = createPageMetadata(
+  "How to Book a Freight Shipment",
+  "Learn how to book a freight shipment, prepare shipping documents, arrange pickup and track cargo with World Famous Logistics BD.",
+  "/getting-started/",
+)
 
 const steps = [
   {

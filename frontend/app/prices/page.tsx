@@ -4,6 +4,13 @@ import { PageHeader } from "@/components/page-header"
 import { Button } from "@/components/ui/button"
 import { BookConsignmentDialog } from "@/components/book-consignment-dialog"
 import { Ship, Plane, Truck, Train, Check } from "lucide-react"
+import { createPageMetadata } from "@/lib/seo"
+
+export const metadata = createPageMetadata(
+  "Freight Pricing and Shipping Quotes",
+  "Compare freight options for air cargo, ocean shipping and road transport. Request a tailored shipping quote from World Famous Logistics BD.",
+  "/prices/",
+)
 
 const pricingPlans = [
     {

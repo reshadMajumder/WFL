@@ -4,6 +4,13 @@ import { PageHeader } from "@/components/page-header"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import { Globe, Users, Award, TrendingUp, Target, Handshake, Clock, Shield, ArrowRight, Phone, Mail } from "lucide-react"
+import { createPageMetadata } from "@/lib/seo"
+
+export const metadata = createPageMetadata(
+  "About Our Company",
+  "Learn about World Famous Logistics BD, a Bangladesh freight forwarder providing international air, sea and road cargo services since 2009.",
+  "/about/",
+)
 
 const stats = [
   { icon: Globe, value: "50+", label: "Countries Served" },
@@ -75,24 +82,24 @@ const milestones = [
 const leadership = [
   {
     name: "MD. Abul Hossain",
-    role: "Managing Partner",
+    role: "Chairman",
     description: "Visionary leadership and corporate governance",
     mobile: "+880 1711 825233",
     email: "a.hossain@worldfamouslogistics.com",
   },
   {
     name: "Shadman Shahriyar Nafi",
-    role: "Partner",
+    role: "Director",
     description: "Leading strategic initiatives and business development",
-    mobile: "+880 1765 407019",
+    mobile: "+880 1975 407019",
     email: "nafi@worldfamouslogistics.com",
   },
   {
-    name: "Md. Salahudiin Chowdhury",
-    role: "Senior Manager – Import Operations",
+    name: "Mr. Nazmul Haque",
+    role: "Managing Director",
     description: "Overseeing import operations and supply chain logistics",
-    mobile: "+8801312531150",
-    email: "salahuddin.bd@worldfamouslogistics.com",
+    mobile: "+880 1713-063486",
+    email: "nazmul.haque@worldfamouslogistics.com",
   },
 ]
 

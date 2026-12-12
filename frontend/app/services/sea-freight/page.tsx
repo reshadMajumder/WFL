@@ -1,12 +1,13 @@
 import { ServicePageLayout } from "@/components/service-page-layout"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
+import { createPageMetadata } from "@/lib/seo"
 
-export const metadata = {
-  title: "Sea Freight Services | World Famous Logistics BD",
-  description:
-    "Full container load (FCL) and less than container load (LCL) ocean shipping services with competitive rates on major trade lanes.",
-}
+export const metadata = createPageMetadata(
+  "Sea Freight Services",
+  "Book FCL, LCL and project cargo ocean freight from Bangladesh with port-to-port and door-to-door shipping support.",
+  "/services/sea-freight/",
+)
 
 const seaFreightData = {  
   title: "Sea Freight",

@@ -1,12 +1,13 @@
 import { ServicePageLayout } from "@/components/service-page-layout"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
+import { createPageMetadata } from "@/lib/seo"
 
-export const metadata = {
-  title: "Road Freight Services | World Famous Logistics BD",
-  description:
-    "Inland haulage and trucking services with door-to-door delivery. Heavy covered trucks, trailers, and containerized cargo transport.",
-}
+export const metadata = createPageMetadata(
+  "Road Freight Services",
+  "Arrange container haulage, FTL, LTL and door-to-door road freight in Bangladesh and cross-border transport routes.",
+  "/services/road-freight/",
+)
 
 const roadFreightData = {
   title: "Road Freight",

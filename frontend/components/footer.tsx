@@ -118,7 +118,7 @@ export function Footer() {
               <div className="space-y-2 text-sm text-primary-foreground/70">
                 <div>a.hossain@worldfamouslogistics.com</div>
                 <div>nafi@worldfamouslogistics.com</div>
-                <div>salahuddin.bd@worldfamouslogistics.com</div>
+                <div>nazmul.haque@worldfamouslogistics.com</div>
               </div>
             </div>
             <div>
@@ -128,9 +128,9 @@ export function Footer() {
               </div>
               <div className="space-y-2 text-sm text-primary-foreground/70">
                 <div>Office: +880-02334419246</div>
-                <div>Managing Partner: +880 1711 825233</div>
-                <div>Partner: +880 1765 407019</div>
-                <div>Senior Manager: +8801312531150</div>
+                <div>Chairman: +880 1711 825233</div>
+                <div>Director: +880 1975 407019</div>
+                <div>Managing Director: +880 1713-063486</div>
               </div>
             </div>
             <div>
@@ -157,6 +157,17 @@ export function Footer() {
         </div>
         <div className="mt-8 text-center text-sm text-primary-foreground/50">
           © {new Date().getFullYear()} World Famous Logistics. All rights reserved.
+          <p className="mt-2 text-xs">
+            Designed &amp; maintained by{" "}
+            <a
+              href="https://www.reshad.dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-colors hover:text-primary-foreground"
+            >
+              reshad.dev
+            </a>
+          </p>
         </div>
       </div>
     </footer>

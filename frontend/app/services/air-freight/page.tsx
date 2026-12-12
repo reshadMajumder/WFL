@@ -1,12 +1,13 @@
 import { ServicePageLayout } from "@/components/service-page-layout"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
+import { createPageMetadata } from "@/lib/seo"
 
-export const metadata = {
-  title: "Air Freight Services | World Famous Logistics BD",
-  description:
-    "Express air cargo services for time-sensitive shipments with global airport coverage. Door-to-door delivery, consolidation, and chartering services.",
-}
+export const metadata = createPageMetadata(
+  "Air Freight Services",
+  "Ship urgent cargo with air freight services from Bangladesh, including consolidation, door-to-door delivery, charter and temperature-controlled handling.",
+  "/services/air-freight/",
+)
 
 const airFreightData = {
   title: "Air Freight",
